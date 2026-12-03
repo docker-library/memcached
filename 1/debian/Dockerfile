@@ -19,9 +19,9 @@ RUN set -eux; \
 	; \
 	rm -rf /var/lib/apt/lists/*
 
-ENV MEMCACHED_VERSION 1.6.45
-ENV MEMCACHED_URL https://memcached.org/files/memcached-1.6.45.tar.gz
-ENV MEMCACHED_SHA1 45038980ea7045a548b9b5b5125ef7116312a768
+ENV MEMCACHED_VERSION 1.6.46
+ENV MEMCACHED_URL https://memcached.org/files/memcached-1.6.46.tar.gz
+ENV MEMCACHED_SHA1 f13f92773e31d21bb5a30895bd9cb0542d1732ec
 
 RUN set -eux; \
 	\
@@ -38,6 +38,7 @@ RUN set -eux; \
 		libssl-dev \
 		make \
 		perl \
+		pkgconf \
 		wget \
 	; \
 	rm -rf /var/lib/apt/lists/*; \
