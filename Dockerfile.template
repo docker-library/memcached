@@ -64,6 +64,7 @@ RUN set -eux; \
 		libssl-dev \
 		make \
 		perl \
+		pkgconf \
 		wget \
 	; \
 	rm -rf /var/lib/apt/lists/*; \
