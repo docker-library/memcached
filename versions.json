@@ -4,7 +4,7 @@
     "url": "https://memcached.org/files/memcached-1.6.46.tar.gz",
     "sha1": "f13f92773e31d21bb5a30895bd9cb0542d1732ec",
     "alpine": {
-      "version": "3.24"
+      "version": "3.25"
     },
     "debian": {
       "version": "trixie"
