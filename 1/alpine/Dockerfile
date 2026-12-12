@@ -14,9 +14,9 @@ RUN set -eux; \
 # ensure SASL's "libplain.so" is installed as per https://github.com/memcached/memcached/wiki/SASLHowto
 RUN apk add --no-cache libsasl
 
-ENV MEMCACHED_VERSION 1.6.46
-ENV MEMCACHED_URL https://memcached.org/files/memcached-1.6.46.tar.gz
-ENV MEMCACHED_SHA1 f13f92773e31d21bb5a30895bd9cb0542d1732ec
+ENV MEMCACHED_VERSION 1.6.47
+ENV MEMCACHED_URL https://memcached.org/files/memcached-1.6.47.tar.gz
+ENV MEMCACHED_SHA1 e1984c72dc641ababf811534919964beae55e56e
 
 RUN set -eux; \
 	\

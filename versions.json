@@ -1,8 +1,8 @@
 {
   "1": {
-    "version": "1.6.46",
-    "url": "https://memcached.org/files/memcached-1.6.46.tar.gz",
-    "sha1": "f13f92773e31d21bb5a30895bd9cb0542d1732ec",
+    "version": "1.6.47",
+    "url": "https://memcached.org/files/memcached-1.6.47.tar.gz",
+    "sha1": "e1984c72dc641ababf811534919964beae55e56e",
     "alpine": {
       "version": "3.25"
     },
